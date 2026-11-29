@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.vercel/
+*.tsbuildinfo
+.open-next/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.dev.vars.example
+dist/
+coverage/
